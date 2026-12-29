@@ -1,0 +1,6 @@
+{
+  "name": "hide-tool-rows",
+  "version": "0.1.0",
+  "description": "도구 실행 줄을 숨긴다. 오류 · 중단된 줄, 권한 확인 창, ctrl+o 화면은 그대로 보이고 /toolrows 로 켜고 끈다",
+  "types": "./types/index.d.ts"
+}

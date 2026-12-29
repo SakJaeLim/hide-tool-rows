@@ -1,0 +1,5 @@
+{
+  "name": "hide-tool-rows",
+  "owner": { "name": "SakJaeLim" },
+  "plugins": [{ "name": "hide-tool-rows", "source": "./" }]
+}
